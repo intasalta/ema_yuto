@@ -9,7 +9,7 @@ ELEV:   403 m  LAT:  23° 38' 00" S  LONG:  64° 28' 00" W
     MEAN                              DEG   DEG         WIND                 DOM
 DAY TEMP  HIGH   TIME   LOW    TIME   DAYS  DAYS  RAIN  SPEED HIGH   TIME    DIR
 ------------------------------------------------------------------------------------
- 1  29.4  34.7   16:00  25.1    7:00   0.0  10.6   0.2   0.8  17.7   23:00    NE
+ 1  29.3  34.7   16:00  21.9   23:30   0.0  10.7  14.6   1.0  17.7   23:00    NE
  2
  3
  4
@@ -41,12 +41,12 @@ DAY TEMP  HIGH   TIME   LOW    TIME   DAYS  DAYS  RAIN  SPEED HIGH   TIME    DIR
 30
 31
 -------------------------------------------------------------------------------------
-    29.4  34.7     1    25.1     1     0.0  10.6   0.2   0.8  17.7     1      NE
+    29.3  34.7     1    21.9     1     0.0  10.7  14.6   1.0  17.7     1      NE
 
 Max >=  32.0:  1
 Max <=   0.0:  0
 Min <=   0.0:  0
 Min <= -18.0:  0
-Max Rain: 0.20 ON 01/12/26
-Days of Rain: 1 (> .2 mm) 0 (> 2 mm) 0 (> 20 mm)
+Max Rain: 14.60 ON 01/12/26
+Days of Rain: 1 (> .2 mm) 1 (> 2 mm) 0 (> 20 mm)
 Heat Base:  18.3  Cool Base:  18.3  Method: Integration
